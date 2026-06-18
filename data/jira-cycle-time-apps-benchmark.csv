@@ -1,0 +1,8 @@
+App_Name,Best_Use_Case,Key_Strengths,Cycle_Time_Histograms,Wait_Time_Isolation,Release_Level_Aggregation
+ActionableAgile (55 Degrees),Enterprise flow metrics & forecasting,Industry standard; flawless scatterplots & Monte Carlo simulations,Yes,Yes,Yes
+Time in Status (SaaSJet),Diagnosing granular bottlenecks,Identifies exact time spent per specific assignee or custom status,No,Yes (Best in class),No
+Screenful Agile Metrics,Executive dashboards & multi-team PMOs,Aggregates data across boards; effortless Fix Version tracking,Yes,Yes,Yes (Best in class)
+Flow Companion,Lightweight dashboard tracking,Excellent free/low-cost gadgets for standard team dashboards,Yes,Basic,No
+Broken Build,Clean & simple cycle time visuals,Highly intuitive UI; easy configuration to exclude weekends/holidays,Yes,Yes,Basic
+Nave,Agile Coaches monitoring flow degradation,Instantly highlights sprint-over-sprint workflow degradation trends,Yes,Yes,Yes
+eazyBI,Complex custom BI reporting,Total data customization using MDX queries (steep learning curve),Yes,Yes,Yes
